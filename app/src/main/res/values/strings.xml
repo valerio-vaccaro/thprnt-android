@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">thprnt - Thermal printer</string>
+    <string name="print_label">Print on thermal printer</string>
+    <string name="no_printer">No printer selected</string>
+    <string name="choose_printer">Choose printer</string>
+    <string name="choose_first">Choose a printer in the settings first.</string>
+    <string name="test_page">Print test page</string>
+    <string name="print_heading">Print something</string>
+    <string name="text_hint">Text to print</string>
+    <string name="print_text">Print text</string>
+    <string name="others_heading">Print from other apps</string>
+    <string name="others_help">Share text, images, PDF files or documents and pick “Print on thermal printer”.</string>
+    <string name="system_print">Turn on in Android print settings</string>
+    <string name="network">Network printer…</string>
+    <string name="network_title">Printer address</string>
+    <string name="bad_address">Enter an address such as 192.168.1.50:9100</string>
+    <string name="pair">Pair a new Bluetooth printer…</string>
+    <string name="allow_bluetooth">Allow Bluetooth access…</string>
+    <string name="turn_on_bluetooth">Turn on Bluetooth…</string>
+    <string name="bluetooth_denied">Bluetooth access was not allowed. You can change this in the app’s Android settings.</string>
+    <string name="no_settings">This device does not have that settings page</string>
+    <string name="no_picker">No app can open files on this device</string>
+    <string name="preview">Print preview</string>
+    <string name="preparing">Preparing…</string>
+    <string name="printing">Printing…</string>
+    <string name="copies">Copies: %1$d</string>
+    <string name="fewer">−</string>
+    <string name="more">+</string>
+    <string name="print">Print</string>
+    <string name="cancel">Cancel</string>
+    <string name="settings">Settings</string>
+    <string name="version">Version %1$s</string>
+    <string name="back">Back</string>
+    <string name="printer_details">%1$s · %2$d mm paper</string>
+    <string name="no_printer_help">Turn the printer on, then tap “Choose printer”.</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="saved_printers">Saved printers</string>
+    <string name="saved_printers_help">Every printer you choose is kept here. Tap one to use it.</string>
+    <string name="edit_printer">Rename or remove %1$s</string>
+    <string name="printer_name">Printer name</string>
+    <string name="remove">Remove</string>
+    <string name="usb">USB</string>
+    <string name="network_short">Network</string>
+    <string name="print_image">Image</string>
+    <string name="print_image_help">Photo, logo, screenshot</string>
+    <string name="print_file">PDF or document</string>
+    <string name="print_file_help">PDF, Word, ODT, HTML, text</string>
+    <string name="fewer_copies">Fewer copies</string>
+    <string name="more_copies">More copies</string>
+    <string name="portrait">Portrait</string>
+    <string name="landscape">Landscape</string>
+    <string name="auto">Automatic</string>
+    <string name="length">About %1$d cm of paper per copy</string>
+    <string name="length_more">Long print, the preview shows only the beginning</string>
+    <string name="adjust">Adjust image…</string>
+    <string name="adjust_done">Done</string>
+    <string name="adjust_reset">Undo changes</string>
+    <string name="adjust_save">Save as default</string>
+    <string name="adjust_saved">Saved for the next prints</string>
+
+    <!-- Settings screen -->
+    <string name="section_paper">Paper</string>
+    <string name="paper_width">Paper width</string>
+    <string name="paper_width_help">Saved for each printer. If the right side is missing, choose fewer dots.</string>
+    <string-array name="paper_width_values">
+        <item>58 mm (384 dots)</item>
+        <item>80 mm (576 dots)</item>
+        <item>80 mm narrow (512 dots)</item>
+        <item>110 mm (832 dots)</item>
+    </string-array>
+    <string name="end">Space at the end</string>
+    <string name="end_help">Blank paper after each copy, so that you tear or cut below the content.</string>
+    <string name="image_end">Extra space after images</string>
+    <string name="image_end_help">Added to the space at the end when an image or PDF page is printed last.</string>
+    <string name="mm">%1$d mm</string>
+    <string name="cut">Cut automatically</string>
+    <string name="cut_help">Only for printers with a cutter.</string>
+    <string name="heat">Print strength</string>
+    <string name="heat_help">Darker prints are slower and use more battery. If strange characters appear, go back to “Printer’s own”.</string>
+    <string-array name="heat_values">
+        <item>Printer’s own</item>
+        <item>Light</item>
+        <item>Dark</item>
+        <item>Very dark</item>
+    </string-array>
+    <string name="section_images">Images and documents</string>
+    <string name="orientation">Orientation</string>
+    <string name="orientation_help">Landscape turns the page so that its width runs along the roll. You can change it in every preview.</string>
+    <string-array name="orientation_values">
+        <item>Portrait</item>
+        <item>Landscape</item>
+        <item>Automatic (turn wide ones)</item>
+    </string-array>
+    <string name="enlarge">Enlarge small images</string>
+    <string name="enlarge_help">Fills the full paper width.</string>
+    <string name="page">PDF page format</string>
+    <string name="page_help">Whole pages keep their proportions, so A4 text gets small. “Content only” cuts the margins off and prints larger.</string>
+    <string-array name="page_values">
+        <item>Same as the document</item>
+        <item>A4</item>
+        <item>Letter</item>
+        <item>Legal</item>
+        <item>Content only</item>
+    </string-array>
+    <string name="section_quality">Image quality</string>
+    <string name="quality_help">For images and PDF pages. The sample shows the dots that will be printed. You can also change these in the preview, for one print.</string>
+    <string name="sample">Sample with colors, greys and fine lines</string>
+    <string name="dither">Dithering</string>
+    <string name="dither_help">How greys are drawn with black dots.</string>
+    <string-array name="dither_values">
+        <item>Floyd–Steinberg (photos)</item>
+        <item>Atkinson (bright, crisp)</item>
+        <item>Stucki (smooth, fine)</item>
+        <item>Ordered pattern</item>
+        <item>Newspaper dots</item>
+        <item>None (pure black and white)</item>
+    </string-array>
+    <string name="brightness">Brightness</string>
+    <string name="brightness_help">Lower values print darker.</string>
+    <string name="contrast">Contrast</string>
+    <string name="auto_contrast">Automatic contrast</string>
+    <string name="auto_contrast_help">Uses the full range from black to white. Good for pale scans.</string>
+    <string name="colors">Color conversion</string>
+    <string name="colors_help">Decides how dark each color prints. A color filter makes its own color light and the others dark.</string>
+    <string-array name="colors_values">
+        <item>Natural</item>
+        <item>Equal (average)</item>
+        <item>Dark colors</item>
+        <item>Light colors</item>
+        <item>Red filter</item>
+        <item>Green filter</item>
+        <item>Blue filter</item>
+    </string-array>
+    <string name="sharpen">Sharpness</string>
+    <string-array name="sharpen_values">
+        <item>Off</item>
+        <item>Light</item>
+        <item>Medium</item>
+        <item>Strong</item>
+    </string-array>
+    <string name="threshold">Black limit</string>
+    <string name="threshold_help">Only for dithering “None”. Higher values turn more greys black.</string>
+    <string name="image_width">Image width</string>
+    <string-array name="image_width_values">
+        <item>Full paper width</item>
+        <item>Three quarters</item>
+        <item>Half</item>
+        <item>One third</item>
+        <item>One quarter</item>
+    </string-array>
+    <string name="image_position">Image position</string>
+    <string name="image_position_help">For images narrower than the paper.</string>
+    <string name="invert">Invert</string>
+    <string name="invert_help">Swaps black and white. Large black areas are slow to print and use much battery.</string>
+    <string name="mirror">Mirror</string>
+    <string name="mirror_help">Swaps left and right, for stencils and transfers.</string>
+    <string name="section_text">Text</string>
+    <string name="text_help">Used when an app does not ask for its own style.</string>
+    <string name="text_size">Text size</string>
+    <string-array name="text_size_values">
+        <item>Normal</item>
+        <item>Large</item>
+        <item>Very large</item>
+        <item>Huge</item>
+    </string-array>
+    <string name="align">Alignment</string>
+    <string-array name="align_values">
+        <item>Left</item>
+        <item>Center</item>
+        <item>Right</item>
+    </string-array>
+    <string name="bold">Bold</string>
+    <string name="section_apps">Other apps</string>
+    <string name="background">Print in the background</string>
+    <string name="background_help">Lets other apps print without showing anything on screen.</string>
+    <string name="system_print_setting">Android print settings</string>
+    <string name="system_print_help">Adds the printer to the Print menu of other apps.</string>
+    <string name="section_about">About</string>
+    <string name="about_version">Version</string>
+    <string name="guide">Guide and source code</string>
+    <string name="guide_url" translatable="false">https://github.com/valerio-vaccaro/thprnt-android</string>
+    <string name="reset">Reset settings</string>
+    <string name="reset_help">Goes back to the defaults and keeps your saved printers.</string>
+    <string name="reset_question">Reset all settings to their defaults?</string>
+    <string name="reset_button">Reset</string>
+
+    <!-- Codes screen -->
+    <string name="print_code">QR code or barcode</string>
+    <string name="print_code_help">Data Matrix, Aztec, PDF417, EAN, Code 128…</string>
+    <string name="codes">QR codes and barcodes</string>
+    <string name="codes_square">2D codes</string>
+    <string name="codes_bars">Barcodes</string>
+    <string name="code_title">Title above the code (optional)</string>
+    <string name="code_content">Content</string>
+    <string name="wifi_name">Network name (SSID)</string>
+    <string name="wifi_password">Password (empty for an open network)</string>
+    <string name="contact_name">Name</string>
+    <string name="contact_phone">Phone number</string>
+    <string name="contact_email">E-mail address</string>
+    <string name="contact_organization">Company (optional)</string>
+    <string name="message">Message</string>
+    <string name="code_size">Size</string>
+    <string name="code_size_help">Codes grow in whole dots, so they can be a little smaller than the size you choose.</string>
+    <string name="qr_level">Error correction</string>
+    <string name="qr_level_help">Higher levels still scan when the print is damaged, but need more dots.</string>
+    <string name="code_height">Bar height</string>
+    <string name="code_label">Print the content below the bars</string>
+    <string name="hint_text">Text or link</string>
+    <string name="hint_code128">Letters, digits and signs, without accents</string>
+    <string name="hint_ean13">12 digits, the check digit is added</string>
+    <string name="hint_ean8">7 digits, the check digit is added</string>
+    <string name="hint_upca">11 digits, the check digit is added</string>
+    <string name="hint_upce">7 digits starting with 0 or 1, the check digit is added</string>
+    <string name="hint_itf">Digits only, a 0 is added in front of an odd number</string>
+    <string name="hint_code39" formatted="false">Capital letters, digits and - . $ / + % space</string>
+    <string name="hint_codabar">Digits and - $ : / . +</string>
+    <string name="code_empty">Fill in the first field to see the code.</string>
+    <string name="code_too_wide">This is too long for the paper width.</string>
+    <string name="code_invalid">This code type cannot hold this content. Check the characters and the length.</string>
+    <string name="code_digits">The number of digits is wrong.</string>
+    <string name="code_check_digit">The number is not valid. Leave out the last digit and the app adds the correct one.</string>
+    <string name="code_fine">Very fine print that may not scan. Choose a larger size or less content.</string>
+    <string-array name="square_types">
+        <item>QR code</item>
+        <item>Data Matrix</item>
+        <item>Aztec</item>
+        <item>PDF417</item>
+    </string-array>
+    <string-array name="bar_types">
+        <item>Code 128</item>
+        <item>EAN-13</item>
+        <item>EAN-8</item>
+        <item>UPC-A</item>
+        <item>UPC-E</item>
+        <item>Code 39</item>
+        <item>Code 93</item>
+        <item>ITF</item>
+        <item>Codabar</item>
+    </string-array>
+    <string-array name="code_content_values">
+        <item>Text or link</item>
+        <item>Wi-Fi access</item>
+        <item>Contact</item>
+        <item>E-mail</item>
+        <item>Phone call</item>
+        <item>SMS</item>
+    </string-array>
+    <string-array name="code_size_values">
+        <item>Automatic</item>
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+        <item>Paper width</item>
+    </string-array>
+    <string-array name="qr_level_values">
+        <item>Low (7 %)</item>
+        <item>Medium (15 %)</item>
+        <item>High (25 %)</item>
+        <item>Highest (30 %)</item>
+    </string-array>
+</resources>

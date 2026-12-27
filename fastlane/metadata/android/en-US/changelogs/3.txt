@@ -1,0 +1,5 @@
+First public release:
+- Text, images, PDF, Word, ODT and HTML
+- QR codes, Data Matrix, Aztec, PDF417 and nine barcode types
+- Dithering, contrast and other image controls with a live preview
+- Saved printers over Bluetooth, USB and network

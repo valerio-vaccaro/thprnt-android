@@ -1,0 +1,31 @@
+thprnt connects your phone to a small receipt printer and lets every other app use it. It is made for portable ESC/POS printers, such as the GOOJPRT 58 mm and 80 mm models.
+
+<b>What you can print</b>
+<ul>
+<li>Text in any language</li>
+<li>Images, with smooth shades, in portrait or landscape</li>
+<li>PDF files, as whole A4, Letter or Legal pages or without margins (Android 5 and newer)</li>
+<li>Text of Word (.docx), OpenDocument (.odt), HTML and text files</li>
+<li>QR codes (links, Wi-Fi, contacts), Data Matrix, Aztec, PDF417, EAN, UPC, Code 128 and other barcodes</li>
+</ul>
+
+<b>How to print</b>
+<ul>
+<li>Share something from any app and check the preview</li>
+<li>Pick the printer in Android's own print dialog (Android 5 and newer)</li>
+<li>Automate it with Tasker, scripts or web links</li>
+<li>Add printing to your own app with one intent. The project page has the full guide</li>
+</ul>
+
+<b>Connections</b>
+<ul>
+<li>Bluetooth (classic serial port; Bluetooth LE only printers are not supported)</li>
+<li>USB cable (Android 3.1 and newer)</li>
+<li>Network printers on port 9100</li>
+</ul>
+
+You can save several printers, each with its own paper width, and set the blank space at the end, print strength and text style. Images can be tuned with six kinds of dithering, brightness, contrast, sharpness and color conversion, with a live preview.
+
+There are no ads, accounts or tracking. The app uses the internet permission only to reach network printers.
+
+Other apps can print in the background by default. You can turn this off in the app.

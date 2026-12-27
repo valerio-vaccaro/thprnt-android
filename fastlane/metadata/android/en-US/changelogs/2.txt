@@ -1,0 +1,8 @@
+- New design with dark mode
+- Settings screen with many more options
+- Saved printers, each with its own name and paper width
+- Print images and PDF pages in portrait or landscape
+- PDF pages keep their A4, Letter or Legal proportions
+- Print Word, ODT and HTML files
+- More blank paper at the end, so you can tear or cut below the content
+- The app shows its version

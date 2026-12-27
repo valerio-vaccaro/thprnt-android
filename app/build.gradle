@@ -1,0 +1,65 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Release signing comes from the environment. Without it Gradle makes an unsigned release APK,
+// which is what F-Droid needs; build.sh asks for the debug key so its APK can be installed.
+def keystorePath = System.getenv('THPRNT_KEYSTORE')
+
+android {
+    namespace = 'io.github.valerio_vaccaro.thprnt'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = 'io.github.valerio_vaccaro.thprnt'
+        minSdk = 9          // Android 2.3
+        targetSdk = 36
+        versionCode = 3     // F-Droid reads these two lines, keep them plain values
+        versionName = '0.0.1'
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePath) {
+                storeFile = file(keystorePath)
+                storePassword = System.getenv('THPRNT_KEYSTORE_PASSWORD')
+                keyAlias = System.getenv('THPRNT_KEY_ALIAS')
+                keyPassword = System.getenv('THPRNT_KEY_PASSWORD') ?: System.getenv('THPRNT_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+            if (keystorePath) {
+                signingConfig = signingConfigs.release
+            } else if (System.getenv('THPRNT_DEBUG_SIGN')) {
+                signingConfig = signingConfigs.debug
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    // An encrypted block only Google can read; F-Droid rejects APKs that contain it.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
+    lint {
+        // These are what keep the app working on old Android versions.
+        error += ['NewApi', 'InlinedApi']
+        abortOnError = true
+    }
+}
+
+dependencies {
+    // 3.3.3 is the last ZXing release that runs on Android < 7.
+    implementation 'com.google.zxing:core:3.3.3'
+    testImplementation 'junit:junit:4.13.2'
+}

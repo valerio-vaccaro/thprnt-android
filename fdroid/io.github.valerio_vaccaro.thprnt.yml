@@ -1,0 +1,26 @@
+Categories:
+  - Connectivity
+  - System
+License: MIT
+AuthorName: Valerio Vaccaro
+SourceCode: https://github.com/valerio-vaccaro/thprnt-android
+IssueTracker: https://github.com/valerio-vaccaro/thprnt-android/issues
+Changelog: https://github.com/valerio-vaccaro/thprnt-android/releases
+
+AutoName: thprnt - Thermal printer
+
+RepoType: git
+Repo: https://github.com/valerio-vaccaro/thprnt-android.git
+
+Builds:
+  - versionName: 0.0.1
+    versionCode: 3
+    commit: REPLACE_WITH_COMMIT_HASH
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.0.1
+CurrentVersionCode: 3
